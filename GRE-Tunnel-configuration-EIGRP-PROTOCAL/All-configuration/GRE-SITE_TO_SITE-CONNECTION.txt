@@ -1,4 +1,4 @@
-ISP-ROUTER
+*********************************************************************ISP-ROUTER************************************************************************************
 
 show running-configuration
 !
@@ -49,6 +49,9 @@ Router#show ip route connected
  C   100.1.1.0/24  is directly connected, Serial0/0/0
  C   150.1.1.0/24  is directly connected, Serial0/1/0
  C   200.1.1.0/24  is directly connected, Serial0/0/1
+
+
+***************************************************************** HUB ROUTER-R1**************************************************************************
 
 Router#show running-config 
 interface Tunnel1
@@ -137,7 +140,7 @@ Router#show ip route connected
 
 
 
-R2-BRANCH 1
+************************************************************R2-BRANCH 1********************************************************************************
 
 Router#show running-config 
 
@@ -212,7 +215,7 @@ Router#show ip route connected
 
 
 
-R3-BRANCH 2
+********************************************************************R3-BRANCH 2*********************************************************************************
 
 Router#show running-config 
 
